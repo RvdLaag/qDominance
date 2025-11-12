@@ -1,0 +1,8 @@
+text.usetex: True
+text.latex.preamble: \usepackage{amsmath}\usepackage{amssymb}
+font.family: serif
+font.serif: Computer Modern
+savefig.bbox: tight
+savefig.format: pdf
+ps.fonttype: 42
+pdf.fonttype: 42
